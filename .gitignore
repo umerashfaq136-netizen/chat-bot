@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+
+# Audio files
+*.wav
+*.mp3
+
+# Environment variables
+.env
+
+# Pycache
+__pycache__/
+*.py[cod]
+
+# VSCode or IDE config
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
